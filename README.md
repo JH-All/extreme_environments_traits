@@ -4,12 +4,6 @@ This repository contains the reproducible R code supporting the manuscript:
 
 **Understanding fish functional diversity in extreme aquatic environments requires stress-relevant traits**
 
-## Overview
-
-The manuscript examines how conventional trait frameworks may overlook important functional differences among fishes inhabiting extreme aquatic environments. We argue that trait selection should reflect the dominant environmental stressors affecting organismal performance.
-
-The simulation illustrates how progressively replacing traditional traits with stress-relevant traits can alter the functional differentiation between fish metacommunities.
-
 ## Simulation design
 
 The script simulates:
