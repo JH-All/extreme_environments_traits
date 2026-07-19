@@ -22,10 +22,3 @@ Traits are standardized before calculating Euclidean distances. Functional space
 - `simulation.R`: complete simulation and Figure 1 code.
 
 All data are generated within the script using a fixed random seed; no external dataset is required.
-
-## Reproducing the analysis
-
-Run the following command from the repository directory:
-
-```bash
-Rscript simulation.R
